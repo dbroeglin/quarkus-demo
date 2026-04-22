@@ -1,0 +1,24 @@
+lockfile_version: '1'
+generated_at: '2026-04-22T05:20:26.992326+00:00'
+apm_version: 0.8.12
+dependencies:
+- repo_url: anthropics/skills
+  host: github.com
+  resolved_commit: b9e19e6f44773509fbdd7001d77ff41a49a486c1
+  virtual_path: skills/skill-creator
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .github/skills/skill-creator
+  content_hash: sha256:b2bfe91d69ca99994c0566baede889e7d2b9bb8791c6b6106c5d387392f717f6
+- repo_url: quarkusio/quarkusdev-skills
+  host: github.com
+  resolved_commit: b7c025b996bb4b9c3054740b242d1f368ae0eadd
+  package_type: apm_package
+  deployed_files:
+  - .github/skills/git-diff-browser
+  - .github/skills/java-classpath-search
+  - .github/skills/java-decompile
+  - .github/skills/quarkus-full-build
+  - .github/skills/quarkus-module-build
+  content_hash: sha256:dee50c7cf00f19a06be8553ac64ce694bd890a22ea10bcccaa7e734ece71f0fb
